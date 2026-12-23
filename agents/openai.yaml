@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT 中文校对与自由组合"
+  short_description: "制作或修改 PPT 时自动处理中文红色波浪线，修复组合限制并验证可编辑性"
+  default_prompt: "请用 $pptx-editability 修复这份演示文稿的中文校对和对象组合问题，另存并验证。"
+
+policy:
+  allow_implicit_invocation: true
